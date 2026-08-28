@@ -5,7 +5,7 @@
     <record id="view_levelix_config_form_crm" model="ir.ui.view">
         <field name="name">levelix.calls.config.form.crm</field>
         <field name="model">levelix.calls.config</field>
-        <field name="inherit_id" ref="levelix_calls_connector.view_levelix_config_form"/>
+        <field name="inherit_id" ref="levelix_Xcalls_connector.view_levelix_config_form"/>
         <field name="arch" type="xml">
             <field name="api_key" position="after">
                 <field name="lead_not_found"/>
@@ -21,7 +21,7 @@
     <record id="view_levelix_call_list_crm" model="ir.ui.view">
         <field name="name">levelix.calls.call.list.crm</field>
         <field name="model">levelix.calls.call</field>
-        <field name="inherit_id" ref="levelix_calls_connector.view_levelix_call_list"/>
+        <field name="inherit_id" ref="levelix_Xcalls_connector.view_levelix_call_list"/>
         <field name="arch" type="xml">
             <field name="contact_name" position="after">
                 <field name="lead_id" optional="show"/>
@@ -33,7 +33,7 @@
     <record id="view_levelix_call_form_crm" model="ir.ui.view">
         <field name="name">levelix.calls.call.form.crm</field>
         <field name="model">levelix.calls.call</field>
-        <field name="inherit_id" ref="levelix_calls_connector.view_levelix_call_form"/>
+        <field name="inherit_id" ref="levelix_Xcalls_connector.view_levelix_call_form"/>
         <field name="arch" type="xml">
             <field name="status" position="after">
                 <field name="partner_id"/>
@@ -66,16 +66,16 @@
     <!-- Menyular (XCall ostiga) -->
     <menuitem id="menu_levelix_user_map"
               name="Operator Mapping"
-              parent="levelix_calls_connector.menu_levelix_root"
+              parent="levelix_Xcalls_connector.menu_levelix_root"
               action="action_levelix_user_map"
               sequence="40"
-              groups="levelix_calls_connector.group_levelix_admin"/>
+              groups="levelix_Xcalls_connector.group_levelix_admin"/>
 
     <menuitem id="menu_levelix_number_fix"
               name="Normalize Phone Numbers"
-              parent="levelix_calls_connector.menu_levelix_root"
+              parent="levelix_Xcalls_connector.menu_levelix_root"
               action="action_levelix_number_fix"
               sequence="50"
-              groups="levelix_calls_connector.group_levelix_admin"/>
+              groups="levelix_Xcalls_connector.group_levelix_admin"/>
 
 </odoo>

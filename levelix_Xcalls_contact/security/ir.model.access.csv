@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_levelix_call_contact_read,levelix.calls.call contact read,levelix_Xcalls_connector.model_levelix_calls_call,base.group_user,1,0,0,0

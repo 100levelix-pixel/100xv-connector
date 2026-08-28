@@ -31,7 +31,7 @@ account and server are required.
     "support": "100levelix@gmail.com",
     "category": "Sales/CRM",
     "license": "LGPL-3",
-    "depends": ["levelix_calls_connector", "crm", "mail", "phone_validation"],
+    "depends": ["levelix_Xcalls_connector", "crm", "mail", "phone_validation"],
     "external_dependencies": {"python": ["requests"]},
     "data": [
         "security/levelix_security.xml",

@@ -68,7 +68,7 @@ class TestIngest(TransactionCase):
             "name": "A Manager", "login": "a-mgr@xcall.test",
             "company_id": self.env.company.id,
             "company_ids": [(6, 0, [self.env.company.id])],
-            "group_ids": [(4, self.env.ref("levelix_calls_connector.group_levelix_manager").id)],
+            "group_ids": [(4, self.env.ref("levelix_Xcalls_connector.group_levelix_manager").id)],
         })
         found = self.Call.with_user(user_a).search([("call_uid", "=", "cc-b")])
         self.assertFalse(found, "boshqa kompaniya qo'ng'irog'i ko'rinmasligi kerak")

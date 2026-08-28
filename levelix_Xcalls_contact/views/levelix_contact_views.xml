@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Calls list: operator ustuni -->
+    <record id="view_levelix_call_list_contact" model="ir.ui.view">
+        <field name="name">levelix.calls.call.list.contact</field>
+        <field name="model">levelix.calls.call</field>
+        <field name="inherit_id" ref="levelix_Xcalls_connector.view_levelix_call_list"/>
+        <field name="arch" type="xml">
+            <field name="contact_name" position="after">
+                <field name="partner_id" optional="show"/>
+                <field name="operator_user_id" optional="hide"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Calls form: kontakt/operator maydonlari -->
+    <record id="view_levelix_call_form_contact" model="ir.ui.view">
+        <field name="name">levelix.calls.call.form.contact</field>
+        <field name="model">levelix.calls.call</field>
+        <field name="inherit_id" ref="levelix_Xcalls_connector.view_levelix_call_form"/>
+        <field name="arch" type="xml">
+            <field name="status" position="after">
+                <field name="partner_id"/>
+                <field name="operator_user_id"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Kontakt (res.partner) formasi: "Call Recordings" varag'i (projects_call_recording uslubi) -->
+    <record id="view_partner_form_calls" model="ir.ui.view">
+        <field name="name">res.partner.form.calls</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook/page[last()]" position="after">
+                <page string="Call Recordings" name="lcc_partner_call_recordings">
+                    <field name="call_recording_ids" mode="list" readonly="1">
+                        <list create="false" edit="false">
+                            <field name="start_time" string="Date"/>
+                            <field name="direction"/>
+                            <field name="number_e164" string="Number"/>
+                            <field name="duration" string="Duration (s)"/>
+                            <field name="status"/>
+                            <field name="operator_user_id" string="Operator"/>
+                            <field name="recording_player" widget="html" string="Recording"
+                                   optional="show"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

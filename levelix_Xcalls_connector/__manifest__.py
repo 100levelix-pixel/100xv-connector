@@ -18,7 +18,7 @@ This module is the technical foundation (phase 1):
   duplicates are rejected, and every event is written to a searchable log.
 
 Mapping calls to CRM leads and attaching the call audio is done by the companion
-module **XCall CRM** (levelix_calls_crm).
+module **XCall CRM** (levelix_Xcalls_crm).
 
 Requirements
 ------------

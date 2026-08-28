@@ -1,0 +1,159 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* levelix_calls_contact
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260609\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-27 09:11+0000\n"
+"PO-Revision-Date: 2026-08-27 09:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Answered"
+msgstr "Отвечен"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Call"
+msgstr "Звонок"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Call %s"
+msgstr "Звонок %s"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/res_partner.py:0
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_res_partner__call_recording_ids
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_res_users__call_recording_ids
+#: model_terms:ir.ui.view,arch_db:levelix_Xcalls_contact.view_partner_form_calls
+msgid "Call Recordings"
+msgstr "Записи звонков"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Call UID"
+msgstr "UID звонка"
+
+#. module: levelix_Xcalls_contact
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_res_partner__call_recording_count
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_res_users__call_recording_count
+msgid "Calls"
+msgstr "Звонки"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Cancelled"
+msgstr "Отменён"
+
+#. module: levelix_Xcalls_contact
+#: model:ir.model,name:levelix_Xcalls_contact.model_res_partner
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_levelix_calls_call__partner_id
+msgid "Contact"
+msgstr "Контакт"
+
+#. module: levelix_Xcalls_contact
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_levelix_calls_call__partner_message_id
+msgid "Contact Chatter Message"
+msgstr "Сообщение в чате контакта"
+
+#. module: levelix_Xcalls_contact
+#: model_terms:ir.ui.view,arch_db:levelix_Xcalls_contact.view_partner_form_calls
+msgid "Date"
+msgstr "Дата"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Details"
+msgstr "Подробности"
+
+#. module: levelix_Xcalls_contact
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_levelix_calls_call__display_name
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_res_partner__display_name
+msgid "Display Name"
+msgstr "Отображаемое имя"
+
+#. module: levelix_Xcalls_contact
+#: model_terms:ir.ui.view,arch_db:levelix_Xcalls_contact.view_partner_form_calls
+msgid "Duration (s)"
+msgstr "Длительность (с)"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Ended"
+msgstr "Завершён"
+
+#. module: levelix_Xcalls_contact
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_levelix_calls_call__id
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Incoming"
+msgstr "Входящий"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Missed"
+msgstr "Пропущен"
+
+#. module: levelix_Xcalls_contact
+#: model_terms:ir.ui.view,arch_db:levelix_Xcalls_contact.view_partner_form_calls
+msgid "Number"
+msgstr "Номер"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+#: model:ir.model.fields,field_description:levelix_Xcalls_contact.field_levelix_calls_call__operator_user_id
+#: model_terms:ir.ui.view,arch_db:levelix_Xcalls_contact.view_partner_form_calls
+msgid "Operator"
+msgstr "Оператор"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Outgoing"
+msgstr "Исходящий"
+
+#. module: levelix_Xcalls_contact
+#: model_terms:ir.ui.view,arch_db:levelix_Xcalls_contact.view_partner_form_calls
+msgid "Recording"
+msgstr "Запись"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/levelix_call.py:0
+msgid "Started"
+msgstr "Начат"
+
+#. module: levelix_Xcalls_contact
+#: model:ir.model,name:levelix_Xcalls_contact.model_levelix_calls_call
+msgid "XCall Call"
+msgstr "Звонок Levelix"
+
+#. module: levelix_Xcalls_contact
+#. odoo-python
+#: code:addons/levelix_calls_contact/models/res_partner.py:0
+msgid "partner_id"
+msgstr ""
