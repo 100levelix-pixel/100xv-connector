@@ -29,7 +29,7 @@ The module does not work standalone - it is a connector to that service.
     "maintainer": "Levelix",
     "support": "100levelix@gmail.com",
     "category": "Tools",
-    "license": "LGPL-3",
+    "license": "OPL-1",
     "depends": ["base"],
     "external_dependencies": {"python": ["requests"]},
     "data": [

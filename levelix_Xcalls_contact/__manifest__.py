@@ -31,7 +31,7 @@ Depends on **XCall Connector**. A XCall account and server are required.
     "maintainer": "Levelix",
     "support": "100levelix@gmail.com",
     "category": "Sales",
-    "license": "LGPL-3",
+    "license": "OPL-1",
     "depends": [
         "levelix_Xcalls_connector",
         "mail",
